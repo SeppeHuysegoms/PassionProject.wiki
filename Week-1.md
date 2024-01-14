@@ -14,7 +14,7 @@ Het belangrijkste gedeelte was kennis maken met de verschillende operators/opera
 * CHOPs: Channel Operators: worden vooral gebruikt om om dingen te gaan aansturen, gaan bijvoorbeeld TOPs dynamisch maken. Gaan hiernaast ook worden gebruikt voor invoer, verwerking, uitvoer en afhandelen van gegevens van externe apparatuur zoals speaker, Kinect. vb van CHOPs: Keyboard In, Mouse In, Math
 * SOPs = Surface Operators: deze familie omvat alles rond het 3D aspect vb SOPs: sphere, box
 * MATs = Material Operators: material & shaders
-* DATs = Data Operators: gaan bewerkingen uitvoeren met data, geen deze kunnen bewerken, aanmaken, doorstyren en ontvangen.
+* DATs = Data Operators: gaan bewerkingen uitvoeren met data, geen deze kunnen bewerken, aanmaken, doorsturen en ontvangen.
 
 
 
