@@ -2,9 +2,21 @@
 
 ## Tijdens de vakantie
 
-Om toch niet volledig van nul te hoeven starten in de 4 weken besloot ik tijdens de vakantie al wat tutorials te bekijken. Deze gingen voornamelijk over Toch Designer zelf en hoe het in elkaar zat. Ik leerde de verschillende opperator families kennen, keyboard shortcuts,...
+Aangezien ik voor mijn project gebruik wilde maken van Touch Designer, een toen voor mij nog compleet onbekend iets. wIlde ik er in de vakantie voor zorgen dat ik toch niet compleet in the dark starte aan mijn project. Ik koos ervoor om heel simpel met de basis te starten en al kennis te maken met Touch Designer.
 
-Dit leerde ik aan de hand van videos van [Bileam Tschepe](https://www.youtube.com/playlist?list=PLFrhecWXVn5862cxJgysq9PYSjLdfNiHz) en van [The Interactive & Immersive HQ](https://www.youtube.com/playlist?list=PLpuCjVEMQha9rjhDET3uuE0T3UeIcROJu) origineel begon ik met de eerste set, maar miste hier soms nog de extra uitleg en simpliciteit om echt een basis te leggen. Dus schakelde ik na enkele videos naar de tweede tutorials om na dat ik deze had afgewerkt verder te gaan met de eerste.
+Om me deze basics aan te leren bekeek ik videos van [Bileam Tschepe](https://www.youtube.com/playlist?list=PLFrhecWXVn5862cxJgysq9PYSjLdfNiHz) en van [The Interactive & Immersive HQ](https://www.youtube.com/playlist?list=PLpuCjVEMQha9rjhDET3uuE0T3UeIcROJu) origineel begon ik met de eerste set, maar miste hier soms nog de extra uitleg en simpliciteit om echt een basis te leggen. Dus schakelde ik na enkele videos naar de tweede tutorials om na dat ik deze had afgewerkt verder te gaan met de eerste.
+
+Deze basis die me werd aangeleerd was echt de basis, zoals leren hoe ik me kon verplaatsen in de workspace, kon inzoomen/uitzoomen, de mappenstructuur binnen een project, hoe je in splitscreen kon werken, enkele keyboard shortcuts die je in een project heel wat kliks kunnen besparen, ...
+
+Het belangrijkste gedeelte was kennis maken met de verschillende operators/operatorfamilies. Binnen Touch Designer werk ja namelijk met verschillende operators (nodes) die je met elkaar gaat verbinden of waartussen je data gaat doorsturen om zo een visuele output te gaan creëren. Binnen deze operators zijn er nog eens zes grote categorieën of families waarin deze zijn opgedeeld:
+
+* TOPs = Texture Operators: zijn de 2D-texuuroperatoren, die veel worden gebruikt en vaak an de basis liggen van een project. vb van TOPS: noise, circle, add
+* CHOPs: Channel Operators: worden vooral gebruikt om om dingen te gaan aansturen, gaan bijvoorbeeld TOPs dynamisch maken. Gaan hiernaast ook worden gebruikt voor invoer, verwerking, uitvoer en afhandelen van gegevens van externe apparatuur zoals speaker, Kinect. vb van CHOPs: Keyboard In, Mouse In, Math
+* SOPs = Surface Operators: deze familie omvat alles rond het 3D aspect vb SOPs: sphere, box
+* MATs = Material Operators: material & shaders
+* DATs = Data Operators: gaan bewerkingen uitvoeren met data, geen deze kunnen bewerken, aanmaken, doorstyren en ontvangen.
+
+
 
 ## Maandag
 
