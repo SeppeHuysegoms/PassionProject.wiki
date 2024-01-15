@@ -15,6 +15,7 @@ Het belangrijkste gedeelte was kennis maken met de verschillende operators/opera
 * SOPs = Surface Operators: deze familie omvat alles rond het 3D aspect vb SOPs: sphere, box
 * MATs = Material Operators: material & shaders
 * DATs = Data Operators: gaan bewerkingen uitvoeren met data, geen deze kunnen bewerken, aanmaken, doorsturen en ontvangen.
+* COMPS = Components: Verschillende componenten, zoals objectcomponenten (3D) en paneelcomponenten (2D en UI), componenten bevatten andere operators. vb van COMPS: Camera, button, slider, base
 
 
 
