@@ -83,7 +83,9 @@ Zo volgde ik nog een tutorial de me kennis liet maken met de geïntegreerde imag
 
 
 <img width="350" alt="Screenshot 2024-01-15 at 21 16 18" src="https://github.com/SeppeHuysegoms/PassionProject/assets/113670522/af34a0a9-82d0-45dd-8a66-54b5024831a1">
+
 https://github.com/SeppeHuysegoms/PassionProject/assets/113670522/b2ee6b53-0443-429d-a2aa-c0ef41fbd84d
+
 https://github.com/SeppeHuysegoms/PassionProject/assets/113670522/3ca0763a-e813-4903-aa0e-c05cde553b13
 
 
