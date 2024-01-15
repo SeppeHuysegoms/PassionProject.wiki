@@ -43,7 +43,7 @@ Maandag lag de focus op het verder leren gebruiken van Touch Designer ik maakte 
 ### Oefening COMPs
 
 <img width="350" alt="Screenshot 2024-01-15 at 11 35 15" src="https://github.com/SeppeHuysegoms/PassionProject/assets/113670522/dd9c7abe-0435-4e91-b08a-9db5667737de">
-<img width="300" alt="Screenshot 2024-01-15 at 11 36 25" src="https://github.com/SeppeHuysegoms/PassionProject/assets/113670522/e55b0a5d-5697-4888-a81d-
+<img width="300" alt="Screenshot 2024-01-15 at 11 36 25" src="https://github.com/SeppeHuysegoms/PassionProject/assets/113670522/73860479-1cbe-4e21-97a7-11f2d1270eeb">
 <img width="300" alt="Screenshot 2024-01-15 at 11 37 33" src="https://github.com/SeppeHuysegoms/PassionProject/assets/113670522/dc809bca-3392-441b-b9d2-0a740240f8ba">
 53c39c045ccb">
 
