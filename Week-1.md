@@ -49,12 +49,21 @@ Maandag lag de focus op het verder leren gebruiken van Touch Designer ik maakte 
 
 ### Oefening SOPs
  
+<img width="350" alt="Screenshot 2024-01-15 at 12 20 26" src="https://github.com/SeppeHuysegoms/PassionProject/assets/113670522/c063cf30-c93b-44f3-a117-f371248ba3f2">
+
+https://github.com/SeppeHuysegoms/PassionProject/assets/113670522/4174e93c-c64b-40ef-b480-a92fcc6332d0
+
+
 Bij de oefening rond SOPs werkte we rond het maken van een sphere die zou gaan reageren op geluidsinput. Op basis van het geluid gaat deze harder of minder hard gaan vervormen. In de setup voor dit project ging het vooral rond het ophalen van deze geluidsinput en deze omvormen naar data die we konden gaan gebruiken als nuttige input. Zo gingen we  eerst kijken naar de luidste inputs, deze gaan omvormen met een math naar de nodige range en hierna een lag erop plaatsen zodat de afbouw van de vorm zacht verloopt, maar als er plots luide input is deze toch direct kan reageren. 
 
 Hierna kwam net gebruik van de SOPs in de picture, voor de transformatie namen we als basis een sphere, die we connecte aan een SOP noise die constant de punten van de sphere random ging laten bewegen. In de noise gingen we amplitude variabel maken aan de sound input, hoe hoger de amplitude hoe meer de sphere ging dismorphed worden. Hierna zorgden we ervoor dat we onze figuur ook effetief konden renderen. Aan de hand van een geo-comp gaan we de figuur gaan renderen, via een phong-mat gaven we material aan onze shape, en om de figuur effectief te laten verschijnen in de render operator moesten we nog een camera en light toevoegen. Eens de figuur zich in de render begeeft wordt deze omgezet van een 3D-shape naar 2D.
 
 
 ### Oefening DATA
+<img width="350" alt="Screenshot 2024-01-15 at 21 07 35" src="https://github.com/SeppeHuysegoms/PassionProject/assets/113670522/2c01e41b-3b31-47aa-8307-1d64492ed929">
+
+https://github.com/SeppeHuysegoms/PassionProject/assets/113670522/60181234-f2be-415d-b765-e355e9101113
+
 
 Om data en zijn gebruik beter te gebruiken maakte ik een oefening waarbij we een video hadden waar tekst op werd getoond. Op basis van een slider ging de tekst worden aangepast maar ook de kleur van de tekst. In eerste instantie maakte we vier test-data operators aan met allemaal verschillende tekst hierin. Deze verbonden we alle vier met een switch, die op basis van zijn index één van de vier teksten ging tonen. Voor de kleuren maakten we gebruik van een tabel, omdat we hier vier waarde gingen instellen, namelijk R,G,B en alpha. Ook deze verbonden we met een switch om elke keer maar één output te hebben.
 
