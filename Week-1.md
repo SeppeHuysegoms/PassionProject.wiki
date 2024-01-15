@@ -46,6 +46,8 @@ Maandag lag de focus op het verder leren gebruiken van Touch Designer ik maakte 
 <img width="300" alt="Screenshot 2024-01-15 at 11 36 25" src="https://github.com/SeppeHuysegoms/PassionProject/assets/113670522/73860479-1cbe-4e21-97a7-11f2d1270eeb">
 <img width="300" alt="Screenshot 2024-01-15 at 11 37 33" src="https://github.com/SeppeHuysegoms/PassionProject/assets/113670522/dc809bca-3392-441b-b9d2-0a740240f8ba">
 
+In deze oefeningen gingen we een visual creëren die we zelf makkelijk gingen kunnen veranderen aan de hand van twee buttons en twee sliders, dit was al eens een handige intro aangezien ik voor mijn project ook de user een visual wil laten aansturen. Om deze input te verkrijgen gingen we aan de slag met COMPs meer bepaald de button en slider. Deze comps bestaan al uit een eigen netwerk die ervoor zorgen dat we deze makkelijk in ons project kunnen slepen en de data uitlezen. Om de data die we eruit haalde nuttig te maken binnen ons project makte we gebruik van math, filter (zelfde als lag maar zal fade in en out met zelfde tijd doen) en nulls. Naast deze COMPs waarmee we user input krijgen maakte we ook gebruik van een container. Deze zorgen ervoor dat je een deel van je operators hierin kan verwerken waardoor je project opgekuist blijft en code die niet veranderlijk is hier dan kan weggestoken zit.
+
 
 ### Oefening SOPs
  
@@ -73,19 +75,24 @@ We linkte de waarde uiteindelijk aan een tekst-top en displayde deze met een ove
 
 ### Extra oefeningen
 
-Hierna ging ik verder met nog enkel tutorials van …. . Om nog meer operators te leren kennen en meer in de flow te komen van Touch Designer.
+Hierna ging ik verder met nog enkel tutorials van [https://www.youtube.com/@TheInteractiveImmersiveHQ](The Interactive Immersive HQ). Om nog meer operators te leren kennen en meer in de flow te komen van Touch Designer.
+
+<img width="350" alt="Screenshot 2024-01-15 at 21 15 52" src="https://github.com/SeppeHuysegoms/PassionProject/assets/113670522/a9ef256e-8b86-4e9c-8aa6-938ec5574321">
 
 Zo volgde ik nog een tutorial de me kennis liet maken met de geïntegreerde image filters van Touch Designer. Hiermee kan je een zeer simpele input een heel andere look mee geven door te spelen met enkele filters.
+
+
+<img width="350" alt="Screenshot 2024-01-15 at 21 16 18" src="https://github.com/SeppeHuysegoms/PassionProject/assets/113670522/af34a0a9-82d0-45dd-8a66-54b5024831a1">
+https://github.com/SeppeHuysegoms/PassionProject/assets/113670522/b2ee6b53-0443-429d-a2aa-c0ef41fbd84d
+https://github.com/SeppeHuysegoms/PassionProject/assets/113670522/3ca0763a-e813-4903-aa0e-c05cde553b13
+
+
 
 Een andere oefening liet me dan weer kennis maken met de cache-operator, hiermee kan je vorige frames opslaan om deze nadien met een cache select weer op te halen. Binnen de oefening werkte we bijvoorbeeld met een banaan die heen en weer bewoog en roteerde, en creëerde we een effect door vijf koppies van -5frames te nemen. Door deze in een composite met een over te plaatsen creëer je een soort van slow-motion effect. Met dezelfde cache werkte we ook om een effect met kleuren te creëren, door drie versies in een reorder te plaatsen en elke versie 1 waarde van RGB toe te wijzen creëer je een zeer kleurrijk en speels effect.
 
 Ik maakte ook nog een oefening rond SOPs en MATs, hierbij werd een terug een sphere gemporphed, maar gingen we aan de hand van noise zelf een material gaan creëren dat op de shape werd getoond. Hierbij was het heel veel spelen met parameters, testen van operators om zo tot een zo visueel interessant mogelijk resultaat te komen. En dit aspect had ik meer en meer door doorheen de verschillende tutorials, Touch Designer is zeer veel experimenteren, proberen en doordat je direct visuele output hebt zie je ook heel snel wat een parameter doet.
 
 
-
-
-
-In deze oefeningen gingen we een visual creëren die we zelf makkelijk gingen kunnen veranderen aan de hand van twee buttons en twee sliders, dit was al eens een handige intro aangezien ik voor mijn project ook de user een visual wil laten aansturen. Om deze input te verkrijgen gingen we aan de slag met COMPs meer bepaald de button en slider. Deze comps bestaan al uit een eigen netwerk die ervoor zorgen dat we deze makkelijk in ons project kunnen slepen en de data uitlezen. Om de data die we eruit haalde nuttig te maken binnen ons project makte we gebruik van math, filter (zelfde als lag maar zal fade in en out met zelfde tijd doen) en nulls. Naast deze COMPs waarmee we user input krijgen maakte we ook gebruik van een container. Deze zorgen ervoor dat je een deel van je operators hierin kan verwerken waardoor je project opgekuist blijft en code die niet veranderlijk is hier dan kan weggestoken zit.
 
 ## Dinsdag
 
