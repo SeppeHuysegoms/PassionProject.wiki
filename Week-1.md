@@ -19,7 +19,7 @@ Het belangrijkste gedeelte was kennis maken met de verschillende operators/opera
 
 ### Oefening TOPs
 <img width="559" alt="Screenshot 2024-01-15 at 10 49 59" src="https://github.com/SeppeHuysegoms/PassionProject/assets/113670522/ea158a36-6d64-4d7e-b15c-e16e1c9867ed">
-<img width="1274" alt="Screenshot 2024-01-15 at 10 50 31" src="https://github.com/SeppeHuysegoms/PassionProject/assets/113670522/a05a504f-8759-40d0-8ee9-977f70ff6115">
+<img width="600" alt="Screenshot 2024-01-15 at 10 50 31" src="https://github.com/SeppeHuysegoms/PassionProject/assets/113670522/a05a504f-8759-40d0-8ee9-977f70ff6115">
 
 
 Binnen deze oefening lag de focus op kennis maken met tops en hun parameters, het einddoel can de oefening was om een compositie te maken bestaande uit verschillende afbeeldingen samen met tekst. Binnen deze oefening leerde ik hoe ik lokale files zoals foto's en videos in Touch Designer kon krijgen. Hiernaast lag de focus vooral op overs en comps, overs werden gebruikt om in eerste instantie onze foto te krijgen in een canvas van het juiste formaat en nadien om de text bij in dit gemaakte canvas te plaatsen. De composite werd gebruikt om tot slot de drie beelden same op 1 canvas te plaatsen. Binnen deze oefening was dit ook nog mogelijk geweest om dit met een over te doen, maar het was de bedoeling om eens kennis te maken hiermee. De composite kan tegenover de over verschillende inputs binnenkrijgen in plaats van de maar twee van de over, en heb je verschillende manieren als operation, je hebt over maar ook multiply, difference,.... Naast deze kennismaking met operators werd het mij ook snel duidelijk hoe belangrijk het is dat je alles mooi en proper houdt binnen de workspace aangezien connecties al snel gaan kruisen.p
