@@ -100,7 +100,21 @@ Ik maakte ook nog een oefening rond SOPs en MATs, hierbij werd een terug een sph
 
 Vandaag ging ik nog even verder met een oefening om me hierna volledig te focussen op mijn project. 
 
-**Voor de oefening ging ik geometry oefening**
+https://github.com/SeppeHuysegoms/PassionProject/assets/113670522/f27a04d4-8761-4b2e-9a14-2eaccfe28fe1
+
+https://github.com/SeppeHuysegoms/PassionProject/assets/113670522/ab05522f-24c5-4b99-87e8-d25e2d289306
+
+
+https://github.com/SeppeHuysegoms/PassionProject/assets/113670522/73026d7c-2ae2-4e32-8391-da4939b445fd
+
+
+https://github.com/SeppeHuysegoms/PassionProject/assets/113670522/dab1bfa6-dc94-409f-908a-e3cb2bb9e901
+
+<img width="350" alt="Screenshot 2024-01-15 at 22 18 43" src="https://github.com/SeppeHuysegoms/PassionProject/assets/113670522/4e38de78-d88f-4024-a7f2-aa2745cb1dcd">
+
+
+
+Ik maakte een oefening rond geometrical patterns, een oefening waarbij een shape werd geinstanced rond een andere shape waardoor je een soort van mandala effect verkrijgt. Dit doen we door bij onze geo-comp een translate OP in te stellen met een andere shape en hier de positie van over te nemen bij translate X,Y en Z. Een ander belangrijk aspect binnen deze oefening was het gebruik van expressies om dingen te laten animeren, aan de hand van de expressie "absTime.seconds" heelde we het aantal seconde op dat het project al running is, door hiervan gebruik te maken creëerde we een constant veranderende waarde. Deze zorgde ervoor dat bijvoorbeeld ons resultaat constant aan het draaien was. Naast effectief praktische leerstof toonde deze oefening nog eens aan dat je door te experimenteren op vaak onverwachte maar interessante resultaten kan komen. Zo werd in het project de cirkel eens vervangen door een sphere, een vierkant en een box om te laten zien hoe je met (bijna) dezelfde setup zeer verschillende resultaten kan bekomen.
 
 Ik werkte aan de hand van enkele tutorials verder aan het verbeteren/ aan leren van mijn skills in Touch Designer. Door het meer gebruiken ontdek ik meer wat er wel iet allemaal mogelijk is en hoe het soms ook vooral experimenteren en testen is om tot een interessant visueel resultaat te komen. 
 
@@ -110,16 +124,49 @@ Hierna kwam een onderdeel dat ik pas realiseerde eens ik nog eens de arduino in 
 
 Hiernaast moest ik ook nog verder nadenken over het visuele aspect van mijn project, ik wist nog niet welke richting ik hiermee wou gaan uitgaan. Maar wist wel dat ik rekening moest houden met het feit dat een user voldoende dingen moet kunnen gaan aanpassen zoal op visueel vlak als op vlak van animatie. Ik zocht online naar verschillende projecten die me visueel interessant leken, dit ging van mensen met een effectieve installatie tot mensen die op de reddit page van Touch Designer een leuk experiment deelde. Na enige tijd merkte ik dat er drie grote categorieën ware waarin de meeste van de projecten konden vallen. 
 
+![liquid](https://github.com/SeppeHuysegoms/PassionProject/assets/113670522/6d22cadb-ee77-4046-9bce-518ecc85b0ef)
+
 De eerste was een meer liquid vibe, waar mensen dan “bubbels” konden gaan vormen en bewegen en aan de hand van parameters de kleuren, glow, … zouden kunnen gaan aanpassen. 
 
+
+![particles](https://github.com/SeppeHuysegoms/PassionProject/assets/113670522/3bf93217-c843-4835-a29d-69be5d14b53b)
+
 De tweede viel onder het particles segment, hier wou ik de user de kans geven om de wolk van particles te laten bewegen, groter/kleiner maken en zouden ze weer de kleuren kunnen gaan aanpassen maar ook de vorm van de particles, het aantal,…
+
+
+![wall](https://github.com/SeppeHuysegoms/PassionProject/assets/113670522/4930810d-625b-4f3a-8113-af6ec80c5689)
 
 Tot slot had ik nog een stijl die meer onder een wall achtig type viel, een visual waarbij allemaal elementen stilstaand zouden beginnen op de projectie en een muur vormen. Aan de hand van interactie zouden mensen dan de lijnen kunnen laten bewegen.
 
 Hierna stelde ik nog enkele extra vragen op voor mijn consult voor de dag nadien en verzamelde ik nog enkele tutorial video’s die eventueel interessant konden zijn.
 
+vragen consult: 
+* Hoe progressie code tonen, Touch designer maak safe files aan op mac zelf, weet niet hoe dit best op github te plaatsen, (gwn map waar ik constant nieuwe file push?)
+* Vraag rond deadline, deze nu zondag terwijl presentatie pas donderdag plaats vindt? Wordt deze nog verplaatst of?
+* Vraag rond visuele stijl, wil dit absoluut zeer abstract en clean houden, maar wel makkelijk aanpasbaar, kleur, vorm, background,
+
 ## Woensdag
 
 Woensdag had ik de kans om mijn huidige progressie te tonen, en mijn vragen te stellen op mijn consult met Wouter.  Zie hieronder kort een samenvatting van de vragen en feedback die ik kreeg op deze consult:
+* Planning momenteel goedgekeurd
+* Andere mac of apparaat nodig voor meerder schermen te kunnen aansturen, M1 macs kunnen dit niet
+* Iets visueler gaan in de blog
+* Blog mag ook uitgebreider beschreven worden
+* Gooi Arduino inputs nog niet volledig weg, je kan meerdere inputs aan dezelfde pin gaan koppelen door met weerstanden te gaan werken
+* Voor de github map met project online gaan smijten => kijk wel naar welke files, maak nodige gitignore indien nodig.
+* Denk al eens na over sound hoe gaat dit in de installatie verwerkt geraken
+* Wordt er gewoon een track afgespeeld qua sound of zelf maken, kijk wat mogelijk is
+
 
 Ik maakte een kort bezoek lang campus om extra ultrasonic sensor te halen die ik nodig had voor mijn project. Nadien ging ik verder met het zoeken naar extra info en tutorials rond particles in Touch Designer zodat ik me hierin verder kon gaan verdiepen en wist wat de mogelijkheden waren.
+
+Ik ging hierna verder met de verkregen feedback, ik las het verkregen artikel rond de arduino. Besloot de blog eens onder handen te nemen zodat deze beter uitgeschreven was. En begon met al wat eerste research rond TouchDesigner en de mogelijkheden die het biedt rondom geluid.
+
+## Donderdag 
+
+Donderdag volgde ik nog enkele oefeningen die op mijn pad waren gekomen, dit keer van een andere creator namelijk [pao olea](https://www.youtube.com/@pao_olea). Deze tutorials spraken me aan omdat ik zag aan de tumbnail dat ze elke keer werkte met een cirkel, maar dat deze verschillende texturen, lagen of onderdelen had waardoor deze er toch elke keer volledig anders uitzag. Uit interesse hoe ze haar resultaten bekwam koos ik er dan ook voor om enkel videos te volgen.
+
+De eerste bestond uit een liquid die constant in een cirkelvormige beweging aan het draaien si met allemaal verschillende lagen die elk een andere kleur hebben.In eerste instantie bestaat de visual uit een cirkel waarin een geblurde noise wordt gemasked (outside luminace). Aan de hand van de feedbackEdge filter gaan er hier al verschillende lagen en edges voor ons gemaakt worden. Hierna ligt de magie van het effect vooral in de feedbackloop die we creëren, in deze loop gaan we de data die we gaan outputten ook constant terug gaan sturen waardoor je in een constant loop blijft zitten, door binnen deze loop de nodige aanpassingen te gaan doen creëren we een extra laag die een extra dimensie toevoegt aan de visual. Zo gaan we inde deze feedback loop onze visual gaan displacen waardoor deze soms buiten onze typische cirkelvorm komt en geven we deze een oppacity van 0.9 waardoor deze na enige tijd door de loop te gaan uitfade. Door hierna nog de nodige kleuren te geven en met edge detection nog extra lagen toevoegt krijg je deze heel complex lijkende visual.
+
+
+
