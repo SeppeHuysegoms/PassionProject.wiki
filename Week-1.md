@@ -24,8 +24,16 @@ Het belangrijkste gedeelte was kennis maken met de verschillende operators/opera
 
 
 
-Binnen deze oefening lag de focus op kennis maken met tops en hun parameters, het einddoel can de oefening was om een compositie te maken bestaande uit verschillende afbeeldingen samen met tekst. Binnen deze oefening leerde ik hoe ik lokale files zoals foto's en videos in Touch Designer kon krijgen. Hiernaast lag de focus vooral op overs en comps, overs werden gebruikt om in eerste instantie onze foto te krijgen in een canvas van het juiste formaat en nadien om de text bij in dit gemaakte canvas te plaatsen. De composite werd gebruikt om tot slot de drie beelden same op 1 canvas te plaatsen. Binnen deze oefening was dit ook nog mogelijk geweest om dit met een over te doen, maar het was de bedoeling om eens kennis te maken hiermee. De composite kan tegenover de over verschillende inputs binnenkrijgen in plaats van de maar twee van de over, en heb je verschillende manieren als operation, je hebt over maar ook multiply, difference,.... Naast deze kennismaking met operators werd het mij ook snel duidelijk hoe belangrijk het is dat je alles mooi en proper houdt binnen de workspace aangezien connecties al snel gaan kruisen.p
+Binnen deze oefening lag de focus op kennis maken met tops en hun parameters, het einddoel can de oefening was om een compositie te maken bestaande uit verschillende afbeeldingen samen met tekst. Binnen deze oefening leerde ik hoe ik lokale files zoals foto's en videos in Touch Designer kon krijgen. Hiernaast lag de focus vooral op overs en comps, overs werden gebruikt om in eerste instantie onze foto te krijgen in een canvas van het juiste formaat en nadien om de text bij in dit gemaakte canvas te plaatsen. De composite werd gebruikt om tot slot de drie beelden same op 1 canvas te plaatsen. Binnen deze oefening was dit ook nog mogelijk geweest om dit met een over te doen, maar het was de bedoeling om eens kennis te maken hiermee. De composite kan tegenover de over verschillende inputs binnenkrijgen in plaats van de maar twee van de over, en heb je verschillende manieren als operation, je hebt over maar ook multiply, difference,.... Naast deze kennismaking met operators werd het mij ook snel duidelijk hoe belangrijk het is dat je alles mooi en proper houdt binnen de workspace aangezien connecties al snel gaan kruisen.
 
+### Oefening CHOPs
+<img width="350" alt="Screenshot 2024-01-15 at 10 55 46" src="https://github.com/SeppeHuysegoms/PassionProject/assets/113670522/e41890c0-afb9-47e5-abde-2d431adfc933">
+
+
+
+
+
+Bij deze oefening stonden CHOPs centraal en hoe je ze nu effectief gebruikt binnen een project. Bij deze oefening gingen we een cirkel gaan aansturen aan de hand van onze muis-positie en als we klikte gingen we de opacity veranderen. Via een mouseIn operator haalde we de nodige data van onze muis op: positie X, positie Y en left button. Aan de hand van een select zonderden we deze elk af zodat we hierna de nodige bewerkingen konden doen. Zo gingen we aan de hand van de math operator de range aanpassen van de positie X & Y zodat deze binnen ons canvas bleven. Bij de click gingen we aan de hand van een lag te werk zodat de overgang van 0 naar 1 smooth gebeurde, via de math paste we nadien de range nog zodat deze van opacity 1 naar 0 ging als we klikte. Een ander nieuw gedeelte was het maken van references, om de opacity en positie van de cirkel aan te passen maakten we references van onze CHOP data naar de nodige parameters.
 
 
 ## Maandag
