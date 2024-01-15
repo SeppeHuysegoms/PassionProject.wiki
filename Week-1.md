@@ -38,7 +38,18 @@ Bij deze oefening stonden CHOPs centraal en hoe je ze nu effectief gebruikt binn
 
 ## Maandag
 
-Maandag lag de focus op het effectief gebruiken van Touch Designer. Ik had vooral theoretische kennis opgedaan tijdens de tutorial videos en ging nu aan de hand van de rest van de videos effectief dingen gaan maken. Hierdoor werd het gebruiken van Touch Designer verder ingeoefend maar merkte ik ook dat de kennis en de logica verder ingeoefend werden. Later op de dag besloot ik verder te kijken naar enkele werken die met touch designer gemaakt zijn om verder mijn project te definenen en te bepalen welke richting ik vooral visueel uit wil.
+Maandag lag de focus op het verder leren gebruiken van Touch Designer ik maakte de nog twee oefeningen af die me resteerde van de tutorials en zocht hierna verder nar enkele simpele en basis oefeningen die me verder leerde kennis maken met de Touch Designer en de logica erachter . Want ik had voornamelijk theoretische kennis opgedaan tijdens de tutorial videos en wou nu deze gaan testen maar vooral ook gaan inoefenen, want desondanks de videos die ik had gekeken was Touch Designer nog steeds iets zeer onbekend en waren er nog vele operators die ik nog niet had gezien en niet over wist wat hun functie was.
+
+### Oefening COMPs
+
+<img width="350" alt="Screenshot 2024-01-15 at 11 35 15" src="https://github.com/SeppeHuysegoms/PassionProject/assets/113670522/dd9c7abe-0435-4e91-b08a-9db5667737de">
+<img width="300" alt="Screenshot 2024-01-15 at 11 36 14" src="https://github.com/SeppeHuysegoms/PassionProject/assets/113670522/05c7bfbb-7961-4280-94ea-2c09e60a3f9c">
+<img width="300" alt="Screenshot 2024-01-15 at 11 36 25" src="https://github.com/SeppeHuysegoms/PassionProject/assets/113670522/e55b0a5d-5697-4888-a81d-53c39c045ccb">
+
+
+
+
+In deze oefeningen gingen we een visual creëren die we zelf makkelijk gingen kunnen veranderen aan de hand van twee buttons en twee sliders, dit was al eens een handige intro aangezien ik voor mijn project ook de user een visual wil laten aansturen. Om deze input te verkrijgen gingen we aan de slag met COMPs meer bepaald de button en slider. Deze comps bestaan al uit een eigen netwerk die ervoor zorgen dat we deze makkelijk in ons project kunnen slepen en de data uitlezen. Om de data die we eruit haalde nuttig te maken binnen ons project makte we gebruik van math, filter (zelfde als lag maar zal fade in en out met zelfde tijd doen) en nulls. Naast deze COMPs waarmee we user input krijgen maakte we ook gebruik van een container. Deze zorgen ervoor dat je een deel van je operators hierin kan verwerken waardoor je project opgekuist blijft en code die niet veranderlijk is hier dan kan weggestoken zit.
 
 ## Dinsdag
 
