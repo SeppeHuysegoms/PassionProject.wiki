@@ -45,7 +45,7 @@ Maandag lag de focus op het verder leren gebruiken van Touch Designer ik maakte 
 <img width="350" alt="Screenshot 2024-01-15 at 11 35 15" src="https://github.com/SeppeHuysegoms/PassionProject/assets/113670522/dd9c7abe-0435-4e91-b08a-9db5667737de">
 <img width="300" alt="Screenshot 2024-01-15 at 11 36 25" src="https://github.com/SeppeHuysegoms/PassionProject/assets/113670522/73860479-1cbe-4e21-97a7-11f2d1270eeb">
 <img width="300" alt="Screenshot 2024-01-15 at 11 37 33" src="https://github.com/SeppeHuysegoms/PassionProject/assets/113670522/dc809bca-3392-441b-b9d2-0a740240f8ba">
-53c39c045ccb">
+
 
 ### Oefening SOPs
  
@@ -80,8 +80,28 @@ In deze oefeningen gingen we een visual creëren die we zelf makkelijk gingen ku
 
 ## Dinsdag
 
+Vandaag ging ik nog even verder met een oefening om me hierna volledig te focussen op mijn project. 
+
+**Voor de oefening ging ik geometry oefening**
+
 Ik werkte aan de hand van enkele tutorials verder aan het verbeteren/ aan leren van mijn skills in Touch Designer. Door het meer gebruiken ontdek ik meer wat er wel iet allemaal mogelijk is en hoe het soms ook vooral experimenteren en testen is om tot een interessant visueel resultaat te komen. 
 
-Ik deed verder ook research naar enkele ideën/oplossingen voor mijn project. Zo ging ik kijken of het misschien niet mogelijk was om in plaats van het controle paneel voor de visual te maken met Arduino dit te doen via een digitale interface. Ik vond hiervoor enkele artikels en videos waar ze het doen aan de hand van websockets om zo de communicatie te regelen tussen een webpagina en Touch designer. Iets wat ik verder deze week wil testen (indien goedgekeurd door coach). Verder dacht ik ook al na over de installatie zelf, aangezien ik hier graag een ruimte wil met drie muren waar de visuals op geprojecteerd worden moest ik ook  nadenken over hoe ik ervoor kon zorgen dat elke beamer het juiste deel van de gehele visual ophaalt. Hiervoor vond ik een makkelijke oplossing binnen touch designer zelf die ik in de eerste week wil testen, zodat ik zekerheid heb over de key elements van mijn project.
+Voor mijn project waren er nog verschillende dingen die ik verder moest uitdenken en controleren of deze wel effectief mogelijk waren. Ik begon met het herlezen van mijn pictch presentie en mijn self evaluation form als startbasis om van hieruit verder te werken. Het eerste ding was de installatie zelf, na wat te vragen bij mijn broer realiseerde ik als snel dat een dome nogal een challenge zou worden en dat ik best dus keek naar iets anders qua ruimte voor de installatie. Het idee van drie muren was nu het volgende op de lijst en iets waar ik verder moest naar kijken, aangezien mijn huidige computer een M1 mac gelimiteerd is aan 1 scherm als extern display. Hier moest ik dus zoeken naar een oplossing of ander apparaat. 
 
-Tot slot bereide ik mijn consult voor, stelde ik een list van vragen op en noteerde ik de huidege situatie van mijn project, plus de komende plannig/ideën.
+Hierna kwam een onderdeel dat ik pas realiseerde eens ik nog eens de arduino in mijn handen had, aangezien de arduino een arduino micro is ben ik beperkt in het aantal input pinnen waardoor het nogal moeilijk kon worden om zowel de ultra sonic senors als de andere inputs allemaal te verbinden op het breadbord, zou ook sowieso een wirwar van kabels worden. Dus keek ik naar andere manieren waarmee users toch de visuals konden gaan aanpassen. Zo kwam ik terecht bij het maken van een webpagina een aan de hand van websockets deze data door te sturen naar Touch Designer.
+
+Hiernaast moest ik ook nog verder nadenken over het visuele aspect van mijn project, ik wist nog niet welke richting ik hiermee wou gaan uitgaan. Maar wist wel dat ik rekening moest houden met het feit dat een user voldoende dingen moet kunnen gaan aanpassen zoal op visueel vlak als op vlak van animatie. Ik zocht online naar verschillende projecten die me visueel interessant leken, dit ging van mensen met een effectieve installatie tot mensen die op de reddit page van Touch Designer een leuk experiment deelde. Na enige tijd merkte ik dat er drie grote categorieën ware waarin de meeste van de projecten konden vallen. 
+
+De eerste was een meer liquid vibe, waar mensen dan “bubbels” konden gaan vormen en bewegen en aan de hand van parameters de kleuren, glow, … zouden kunnen gaan aanpassen. 
+
+De tweede viel onder het particles segment, hier wou ik de user de kans geven om de wolk van particles te laten bewegen, groter/kleiner maken en zouden ze weer de kleuren kunnen gaan aanpassen maar ook de vorm van de particles, het aantal,…
+
+Tot slot had ik nog een stijl die meer onder een wall achtig type viel, een visual waarbij allemaal elementen stilstaand zouden beginnen op de projectie en een muur vormen. Aan de hand van interactie zouden mensen dan de lijnen kunnen laten bewegen.
+
+Hierna stelde ik nog enkele extra vragen op voor mijn consult voor de dag nadien en verzamelde ik nog enkele tutorial video’s die eventueel interessant konden zijn.
+
+## Woensdag
+
+Woensdag had ik de kans om mijn huidige progressie te tonen, en mijn vragen te stellen op mijn consult met Wouter.  Zie hieronder kort een samenvatting van de vragen en feedback die ik kreeg op deze consult:
+
+Ik maakte een kort bezoek lang campus om extra ultrasonic sensor te halen die ik nodig had voor mijn project. Nadien ging ik verder met het zoeken naar extra info en tutorials rond particles in Touch Designer zodat ik me hierin verder kon gaan verdiepen en wist wat de mogelijkheden waren.
