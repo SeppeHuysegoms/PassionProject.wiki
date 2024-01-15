@@ -47,6 +47,32 @@ Maandag lag de focus op het verder leren gebruiken van Touch Designer ik maakte 
 <img width="300" alt="Screenshot 2024-01-15 at 11 37 33" src="https://github.com/SeppeHuysegoms/PassionProject/assets/113670522/dc809bca-3392-441b-b9d2-0a740240f8ba">
 53c39c045ccb">
 
+### Oefening SOPs
+ 
+Bij de oefening rond SOPs werkte we rond het maken van een sphere die zou gaan reageren op geluidsinput. Op basis van het geluid gaat deze harder of minder hard gaan vervormen. In de setup voor dit project ging het vooral rond het ophalen van deze geluidsinput en deze omvormen naar data die we konden gaan gebruiken als nuttige input. Zo gingen we  eerst kijken naar de luidste inputs, deze gaan omvormen met een math naar de nodige range en hierna een lag erop plaatsen zodat de afbouw van de vorm zacht verloopt, maar als er plots luide input is deze toch direct kan reageren. 
+
+Hierna kwam net gebruik van de SOPs in de picture, voor de transformatie namen we als basis een sphere, die we connecte aan een SOP noise die constant de punten van de sphere random ging laten bewegen. In de noise gingen we amplitude variabel maken aan de sound input, hoe hoger de amplitude hoe meer de sphere ging dismorphed worden. Hierna zorgden we ervoor dat we onze figuur ook effetief konden renderen. Aan de hand van een geo-comp gaan we de figuur gaan renderen, via een phong-mat gaven we material aan onze shape, en om de figuur effectief te laten verschijnen in de render operator moesten we nog een camera en light toevoegen. Eens de figuur zich in de render begeeft wordt deze omgezet van een 3D-shape naar 2D.
+
+
+### Oefening DATA
+
+Om data en zijn gebruik beter te gebruiken maakte ik een oefening waarbij we een video hadden waar tekst op werd getoond. Op basis van een slider ging de tekst worden aangepast maar ook de kleur van de tekst. In eerste instantie maakte we vier test-data operators aan met allemaal verschillende tekst hierin. Deze verbonden we alle vier met een switch, die op basis van zijn index één van de vier teksten ging tonen. Voor de kleuren maakten we gebruik van een tabel, omdat we hier vier waarde gingen instellen, namelijk R,G,B en alpha. Ook deze verbonden we met een switch om elke keer maar één output te hebben.
+
+Om de tekst en kleur te laten aanpassen maakten we gebruik van een slider-comp, waar we eerst de range van 0 tot 1 naar 0 tot 3 aanpaste en nadien ervoor zorgde dat de waarde werd afgerond zodat er elke keer een juiste index was om aan te spreken. 
+
+We linkte de waarde uiteindelijk aan een tekst-top en displayde deze met een over-top over onze video. Om de overgang tussen de verschillende stijlen smooth te laten voorlopen voegde we nog een filter toe, maar vooraleer we deze konden gebruiken moesten we een datta-chop toevoegen die de data van een data operator omzette naar data voor een chop-operator. 
+
+### Extra oefeningen
+
+Hierna ging ik verder met nog enkel tutorials van …. . Om nog meer operators te leren kennen en meer in de flow te komen van Touch Designer.
+
+Zo volgde ik nog een tutorial de me kennis liet maken met de geïntegreerde image filters van Touch Designer. Hiermee kan je een zeer simpele input een heel andere look mee geven door te spelen met enkele filters.
+
+Een andere oefening liet me dan weer kennis maken met de cache-operator, hiermee kan je vorige frames opslaan om deze nadien met een cache select weer op te halen. Binnen de oefening werkte we bijvoorbeeld met een banaan die heen en weer bewoog en roteerde, en creëerde we een effect door vijf koppies van -5frames te nemen. Door deze in een composite met een over te plaatsen creëer je een soort van slow-motion effect. Met dezelfde cache werkte we ook om een effect met kleuren te creëren, door drie versies in een reorder te plaatsen en elke versie 1 waarde van RGB toe te wijzen creëer je een zeer kleurrijk en speels effect.
+
+Ik maakte ook nog een oefening rond SOPs en MATs, hierbij werd een terug een sphere gemporphed, maar gingen we aan de hand van noise zelf een material gaan creëren dat op de shape werd getoond. Hierbij was het heel veel spelen met parameters, testen van operators om zo tot een zo visueel interessant mogelijk resultaat te komen. En dit aspect had ik meer en meer door doorheen de verschillende tutorials, Touch Designer is zeer veel experimenteren, proberen en doordat je direct visuele output hebt zie je ook heel snel wat een parameter doet.
+
+
 
 
 
