@@ -160,7 +160,7 @@ Woensdag had ik de kans om mijn huidige progressie te tonen, en mijn vragen te s
 
 Ik maakte een kort bezoek lang campus om extra ultrasonic sensor te halen die ik nodig had voor mijn project. Nadien ging ik verder met het zoeken naar extra info en tutorials rond particles in Touch Designer zodat ik me hierin verder kon gaan verdiepen en wist wat de mogelijkheden waren.
 
-Ik ging hierna verder met de verkregen feedback, ik las het verkregen artikel rond de arduino. Besloot de blog eens onder handen te nemen zodat deze beter uitgeschreven was. En begon met al wat eerste research rond TouchDesigner en de mogelijkheden die het biedt rondom geluid.
+Ik ging hierna verder met de verkregen feedback, ik las het verkregen artikel rond de arduino. En begon met al wat eerste research rond TouchDesigner en de mogelijkheden die het biedt rondom geluid.
 
 ## Donderdag 
 
@@ -211,4 +211,23 @@ Ik volgde een oefening die aan de slag ging met particles om deze te laten reage
 ## Weekend
 
 
+In het weekend ging ik aan de slag met wat complexere oefeningen rond particles, ik keek meer naar oefeningen die de richting uitgaan die ik ook wil bereiken voor mijn eigen eindresultaat. Via deze weg wou ik al meer kennis ophalen rond hoe ik zelf hiermee aan de slag kon en zelf mee te gaan experimenteren. 
+
+https://github.com/SeppeHuysegoms/PassionProject/assets/113670522/feeb4a0c-8382-4392-998a-b50594c51b07
+
+<img width="1162" alt="Screenshot 2024-01-16 at 21 07 28" src="https://github.com/SeppeHuysegoms/PassionProject/assets/113670522/09104d75-ff4a-4764-98d2-f82cc052f7c4">
+
+
+In de particle flowfield maakten we aan de hand van twee ramps een vierkant door de RGB te koppelen aan de XYZ positie van onze geo, hierna gingen we aan de hand van een feedbackloop met hierin noise het effect creëren dat deze uit elkaar stroomt waardoor je een flow krijgt. Hierna maakten we gebruik van een zelfgemaakt life network dat ervoor zorgde dat er meer particles aanwezig waren door de originele shape mee over te nemen. Door hierna de andere output te linken aan de kleuren RGB van onze geo werd er diepte gecreëerd in onze compositie en viel de harde shape van het vierkant minder op. Door hierna na onze render een feedback loop toe te voegen zorgde we ervoor dat het niet single particles waren die rond floate maar dat deze een trail achter lieten waardoor een effectief flowfield was. Hierna werd er verder in de oefening vooral gespeeld en getweaked aan de visual zo werd er een math toegevoegd om de expansie van de figuur groter te maken voegde we enkele operators toe in de feedbackloop om de particles een twirl te laten maken, speelde we met andere input shapes zoals een circle or sphere SOP, spelen met de camera om zo een heel andere render te krijgen,...
+
+Binnen deze oefening zat ik enige tijd vast door het simpelweg fout plaatsen van mijn feedbackloop, ik had deze tussen twee verschillende operators geplaatst dan in de video werd getoond waardoor ik het gewenste effect niet verkreeg. Door zoeken van en het uitschakelen van enkele operators merkte ik uiteindelijk de fout op. Een ander leerpunt was de grote van het project dit was het eerste grotere project en ik merkte al snel dat hierdoor connecties nog meer beginnen te kruisen en dat de positie van je operators essentieel is, het groeperen van en plaatsen van voldoende nulls als checkpoints doet veel.
+
+
+
+https://github.com/SeppeHuysegoms/PassionProject/assets/113670522/3508f5f7-eca1-4f05-b385-8d7425dff07d
+
+<img width="960" alt="Screenshot 2024-01-16 at 21 34 06" src="https://github.com/SeppeHuysegoms/PassionProject/assets/113670522/1a8c643f-8587-4745-85d8-7e7c962c1201">
+
+
+Bij de andere oefening maakten we gebruik van de particlesGPU om een particle effect te bekomen. ALs basis input namen we weer een vierkant dat we maakten door de RGB waarde. Om hierna dit vierkant van particles te laten bewegen gaven we bij de particlesGPU input 3 optical flow noise binnen. Om van deze movement een blijvend effect te maken hadden we een feedbackloop nodig na de render waardoor de basis voor het effect werd gelegd. Als extra input bij onze particles GPU gaven we ook nog kleuren mee om de zwart wit versie om te zetten naar de geselecteerde kleuren van onze ramp, deze werden gedisplaced door deze in een operator te plaatsen met een lookup. De huidige situatie qua animatie was dat onze particles zich naar een bepaalde vorm gingen zetten en hierna constant in deze vorm gingen blijven bewegen, om hier verandering in te brengen voegde we eerst inputs toe. Door de 2 of 3 key in te drukken veranderde we de vorm waarin de particles gingen animeren en veranderde deze hiernaar om hierna terug dezelfde animatie te blijven doorvoeren. Om dit aan te passen maakten we met CHOPs een value aan die constant lichtjes onze noise ging transformen waardoor er een constante animatie werd gecreëerd.
 
