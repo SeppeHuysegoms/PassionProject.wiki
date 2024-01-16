@@ -197,7 +197,14 @@ https://github.com/SeppeHuysegoms/PassionProject/assets/113670522/921655bb-f837-
 
 <img width="1023" alt="Screenshot 2024-01-16 at 14 55 44" src="https://github.com/SeppeHuysegoms/PassionProject/assets/113670522/35baa752-564d-4dd4-a553-57f7e9de7bde">
 
-Ik ging verder met een low-level oefening rond noise, bij deze oefening werd er een een grid gemorphed door noise waardoor we een als basis een lap stof kregen die bewoog door de wind. Het main effect van noise te krijgen op onze shape is door gebruik te maken van een line-MAT en hier de draw line af te zetten en de vector aan, hierdoor krijgen we op elk punt van de shape een lijn getekend die mee gaat bewegen. Om hierna een meer fluffy effect te gaan creëren wordt er een fractal SOp gebruikt die extra punten gaat toevoegen en hierdoor het eerder gemaakte effect gaat gaan versterken.
+Ik ging verder met een low-level oefening rond noise, bij deze oefening werd er een een grid gemorphed door noise waardoor we een als basis een lap stof kregen die bewoog door de wind. Het main effect van noise te krijgen op onze shape is door gebruik te maken van een line-MAT en hier de draw line af te zetten en de vector aan, hierdoor krijgen we op elk punt van de shape een lijn getekend die mee gaat bewegen. Om hierna een meer fluffy effect te gaan creëren wordt er een fractal SOP gebruikt die extra punten gaat toevoegen en hierdoor het eerder gemaakt effect gaat gaan versterken.
+
+
+https://github.com/SeppeHuysegoms/PassionProject/assets/113670522/96e1cdb9-f703-40df-af2a-24c1f9b34c7d
+
+<img width="450" alt="Screenshot 2024-01-16 at 18 46 44" src="https://github.com/SeppeHuysegoms/PassionProject/assets/113670522/a4c58e57-76e2-488a-a257-7aa432e54e9b">
+
+Ik volgde een oefening die aan de slag ging met particles om deze te laten reageren op een kinect, ik dacht eerst dat dit ook wel met mijn gewone mac-camera zou werken maar tijdens de oefening zelf realiseerde ik dat dit dus niet werkt. Hierdoor is de oefening meer een experiment geworden met wat eigen interpretatie. DE oefening bestaat eigenlijk uit een twee lagen background en particle cloud, maar worden beide met dezelfde basis gebouwd. In eerste instantie wordt er op basis van twee noise inputs een displace gedaan, om zo een interessante background/basis te hebben, hierna voegen we hier een extra noise aan toe die het een pixelated feel geeft en transformeren we het van zwart wit naar kleuren. Om ons grid te gaan displacen maken we gebruik van een texture, waar we onze background gaan gebruiken als heightmap en colormap. Doordat onze heightmap een noise heeft, zorgen we ervoor dat er partciles worden gemaakt inplaats van lijnen. 
 
 
 
