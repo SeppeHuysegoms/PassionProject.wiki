@@ -194,6 +194,7 @@ Een andere video die ik tegenkwam rond [a different approach to particle systems
 
 
 https://github.com/SeppeHuysegoms/PassionProject/assets/113670522/921655bb-f837-49d1-8b5d-03fcb4b32219
+
 <img width="1023" alt="Screenshot 2024-01-16 at 14 55 44" src="https://github.com/SeppeHuysegoms/PassionProject/assets/113670522/35baa752-564d-4dd4-a553-57f7e9de7bde">
 
 Ik ging verder met een low-level oefening rond noise, bij deze oefening werd er een een grid gemorphed door noise waardoor we een als basis een lap stof kregen die bewoog door de wind. Het main effect van noise te krijgen op onze shape is door gebruik te maken van een line-MAT en hier de draw line af te zetten en de vector aan, hierdoor krijgen we op elk punt van de shape een lijn getekend die mee gaat bewegen. Om hierna een meer fluffy effect te gaan creëren wordt er een fractal SOp gebruikt die extra punten gaat toevoegen en hierdoor het eerder gemaakte effect gaat gaan versterken.
