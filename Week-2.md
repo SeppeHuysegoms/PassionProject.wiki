@@ -1,1 +1,5 @@
 # Week 2
+
+## Maandag
+
+Maandag besloot ik om mijn blog te updaten, ik had deze namelijk al enkele dagen uit het oog verloren. Ik schreef wel elke keer kort op wat ik na een oefening had geleerd of welke problemen ik had ondervonden maar had dit nog niet in mijn github wiki gezet. Tijdens het schrijven van mijn blog ging ik vaak terug naar mijn gemaakte oefeningen voor assets en voor hier en daar nog extra details, maar deze vinden was moeilijker dan gedacht, ik merkte dat mijn naamgeving niet altijd even goed zat en dat ik even nodig had vooraleer ik de juiste oefening gevonden had, punt 1 van verbetering. Het andere punt van verbetering was dat het uitschrijven van de blog langer duurde dan ik initieel in gedachte had zeker als je al enkele dagen achter zit, dus vanaf nu elke dag updaten zodat dit op tempo blijft en geen hele voormiddag van tijd opslorpt. 
