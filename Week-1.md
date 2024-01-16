@@ -190,5 +190,9 @@ Vrijdag starte ik me meer te richten op de visuele stijl die ik wou uitgaan met 
 
 Zo bekeek ik volgende video [TOUCHDESIGNER: Particles](https://www.youtube.com/watch?v=bqki-lGKIIo) hierbij werd er gebruik gemaakt van de particles GPU, een network dat TouchDesigner zelf heeft gemaakt binnen de tools. Dit is een makkelijke start om te beginnen met particles aangezien je deze zelf net van nul hoeft te creëeren en er zeer veel parameters zijn waarmee je kan gaan spelen. In de video wordt er dieper ingegaan over deze parameters, er wordt getoond welke presets er zijn qua particles, hoe de forces een invloed hebben op de flow van de particles, de kleur. Veel dingen worden uitgelegd door effectief in het premade network te gaan en te kijken naar welke chops er hier gebruikt worden om dingen et gaan aansturen en deze te gaan overnemen.
 
+Een andere video die ik tegenkwam rond [a different approach to particle systems](https://www.youtube.com/watch?v=QfMskYAlWK4&t=202s) toonde hoe je een particle effect kan verkrijgen op een andere manier, hier ging ze te werk met een geometry comp die een cirkel als input krijgt die zo klein is dat het op een particle lijkt. Met een noise met RGB values die dan deze geometry comp gingen aansturen, bepaalde ze de X, Y en Z positie van de verschillende cirkels waardoor je een particle effect verkrijgt. Door dit project en andere merk ik dat ook al wil ik als eindresultaat particles verkrijgen dat ik hiervoor niet rechtstreeks de particle GPU moet gebruiken, er zijn verschillende en misschien wel betere manieren om mijn eindresultaat te gaan bereiken.
+
+## Weekend
+
 
 
