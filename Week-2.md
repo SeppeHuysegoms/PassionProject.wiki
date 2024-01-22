@@ -13,7 +13,7 @@ Nadien ging ik verder met de oefening, je zorgt ervoor dat je de laatste waarde 
 
 Dinsdag ging ik doorheen de dag verder met het updaten van mijn blog zodat dit afgerond was en ging ik tussendoor ook verder met het werken met arduino. Een probleem dat ik de dag voordien opmerkte was dat tijdens het aansturen van de bal met mijn vinger de ultrasonic sensor soms naar null sprong en dus geen signaal opving doordat mijn vinders te smal waren om het signaal door te sturen. Door gebruik te maken van een groter oppervlak zoals een stuk karton kwam dit al veel minder voor, aan de hand van code zou ik dit ook verder kunnen gaan oplossen door de null er te gaan uit filteren, al is dit geen waterdichte oplossing als een persoon zijn vingers gebruikt een meermaals het signaal mist. 
 
-![20240117_090024](https://github.com/SeppeHuysegoms/PassionProject/assets/113670522/96080817-2212-4f6b-9f1e-49ab20718c48)
+<img width="450" alt="Screenshot 2024-01-22 at 22 39 14" src="https://github.com/SeppeHuysegoms/PassionProject/assets/113670522/96080817-2212-4f6b-9f1e-49ab20718c48">
 
 Ik ging verder met meerder ultrasonic sensors op mijn bord te plaatsen om te zien hoe dit werkte en hoe de plaatsing het beste van plan ging. Om ervoor te zorgen dat ze elkaar nu niet blokkeerde plaatse ik ze allemaal naast elkaar waardoor het niet mogelijk was om ze aan te sturen met je vingers. Hiervoor moet ik ze horizontaal naast elkaar plaatse in de andere richting, momenteel weet ik niet of dit mogelijk is aangezien de draden die ik denk hiervoor nodig te hebben niet passen op de pinnen. Zelfs als ik ze zo kan plaatsen moet ik zien of er niet te veel plaats tussen is om aan te sturen met 1 hand. 
 
