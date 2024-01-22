@@ -105,3 +105,12 @@ Desondanks dat het in het begin visueel interessanter is om de gebruiker een bes
 Ik begon dan ook aan het uitwerken van dit idee, hiervoor vond ik niet direct een leidraad dus besloot ik om op mijn eigen kennis te rekenen en van nul te starten. Het idee zou zijn dat de gebruikers aan de hand van een shape ( starten met cirkel) op en canvas kunnen bewegen en dat hieruit particles gaan stromen om zo een nieuwe visual te gaan creëren.
 
 
+<img width="400" alt="Screenshot 2024-01-22 at 23 03 51" src="https://github.com/SeppeHuysegoms/PassionProject/assets/113670522/d8d49032-8eb6-4ecb-b181-ce07e9b51efc">
+
+<img width="400" alt="Screenshot 2024-01-22 at 23 04 11" src="https://github.com/SeppeHuysegoms/PassionProject/assets/113670522/857c5619-b050-4884-b37e-531e439ebe9f">
+
+
+
+Ik maakte de basic setup zoals ik deze had aangeleerde de afgelopen weken, maar zorgde er nu voor dat in plaats van dat direct een heel vlak uit particles ging gaan bestaand dat ik deze kon gaan controleren met een cirkel die voor nu werd aangestuurd door mijn muis. Dit deed ik door een multiply te plaatsen over dit typische vlak en hierdoor een mask te gaan uitvoeren. Een probleem dat me opviel was dat mijn cirkel allemaal punten vanuit het midden achter zich kreeg, ik probeerde te kijken waar de oorzaak lag maar merkte niet direct waar dit aan lag, ik bekijk dan individueel de parameters en ging hiermee spelen tot dat ik zag dat toen ik input smoothness wijzigde ik een verandering kreeg er waren minder punten, ik deed dit dan maar voor alle operators maar het probleem was nog steeds niet weg. Na veel zoeken kwam ik uiteindelijk bij mijn input cirkel de boosdoener tegen, door hier de softness type aan te passen naar linear verdween het probleem en kon ik verder gaan met mijn opdracht.
+
+
