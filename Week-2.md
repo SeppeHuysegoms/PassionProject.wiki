@@ -71,7 +71,7 @@ Op het laatste van de dag stuurde ik nog Simon, deze had me tijdens een gesprek 
 
 Vrijdag ging een zeer groot deel van mijn tijd naar het bekijken van de werken van de eerste jaars en hierop feedback te geven. 
 
-<img width="1040" alt="Screenshot 2024-01-19 at 16 52 39" src="https://github.com/SeppeHuysegoms/PassionProject/assets/113670522/0d2c765c-9af7-420b-9020-a986cfd835cf">
+<img width="450" alt="Screenshot 2024-01-19 at 16 52 39" src="https://github.com/SeppeHuysegoms/PassionProject/assets/113670522/0d2c765c-9af7-420b-9020-a986cfd835cf">
 
 Ik kreeg hiernaast ook antwoord op mijn mail van Simon. Hij stuurde me dat de Arduino mega was vast gesoldeerd in het project en het dus niet meer mogelijk was om deze te gebruiken. Maar stuurde me wel een link naar degenen die hij had aangekocht, dit was geen echte arduino en hierdoor een stuk goedkoper, maar wel even betrouwbaar aangezien hij hem al had gebruikt. Ik zocht verder naar de nodige materialen, ik voegde de PCB platen toe, stackable headers zodat ik mij Arduino niet moest vast solderen en nog extra kabels voor de zekerheid.
 
