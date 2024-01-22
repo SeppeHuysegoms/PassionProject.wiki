@@ -49,9 +49,26 @@ Ik kreeg hiernaast ook antwoord op mijn mail van Simon. Hij stuurde me dat de ar
 
 Ik nam ook de nodige contacten op voor de rest van de nodige materialen. Zo regelde ik een soldeerbout en kon ik via medestudenten ook nog extra arduino onderdelen regelen.
 
+
+https://github.com/SeppeHuysegoms/PassionProject/assets/113670522/6c728a66-df73-43c8-aac6-5cd5dfc23c8f
+
+
+<img width="1369" alt="Screenshot 2024-01-22 at 22 32 36" src="https://github.com/SeppeHuysegoms/PassionProject/assets/113670522/2a82dc1b-4550-44c9-adec-2fea21bfb412">
+
+
 Hierna ging ik opzoek naar manieren om met partciles te gaan interacten. Ik vond verschillende video’s die elk op een eigen manier hiermee aan de slag gingen.Ik ging als eerste aan de slag met een oefening die partciles ging gaan aantrekken aan de hand van een metaball. Hierbij ging de metaball als force input gegeven worden waardoor de partciles uit hun normale flow werden getrokken. Eens je deze aan de muis verbond kreeg je een leuk effect om mee te spelen. Als je voldoende particles had kreeg je een vertex-achtige bol die werd gevoerd door de particles. Na enige tijd verdwenen deze wel of smeet je de partciles weg en moest je opnieuw particles gaan ophalen. Hierdoor was het eerder iets waarmee je dingen kapot maakte dan maakte, aangezien eens een partcile uit zijn flow werd getrokken deze hier ook niet meer naar terugging. Hierdoor werd het visueel heel snel saai en was er een niet al te groot level van immersive. 
 
 ## Weekend
+
+https://github.com/SeppeHuysegoms/PassionProject/assets/113670522/dc4a1e49-f90a-49ca-ac28-2960e10d915e
+
+
+https://github.com/SeppeHuysegoms/PassionProject/assets/113670522/846fd66e-eb08-49e1-babf-c014d3564b67
+
+
+<img width="350" alt="Screenshot 2024-01-22 at 22 27 50" src="https://github.com/SeppeHuysegoms/PassionProject/assets/113670522/1c96d32f-c35e-4dec-936d-324f8a0a019e">
+<img width="350" alt="Screenshot 2024-01-22 at 22 28 00" src="https://github.com/SeppeHuysegoms/PassionProject/assets/113670522/195648a9-863b-474c-a7c4-dbc31eac991c">
+
 
 In het weekend begon ik aan een andere oefening, deze sloot visueel al eerder aan bij wat ik in gedachte had binnen mijn project. Binnen deze opdracht ging er gewerkt worden met attractors, dit was zeer gelijkaardig aan een metaball. Hierbij gingen we terwijl we de positie van onze particles bepaalde een attractor gaan toevoegen. Hierbij gingen we deze attractor constant laten bewegen op basis van noise om zo random posities te genereren, hetzelfde deden we voor een noise die geleidelijk veranderde om ook de force waarmee de attractor de particles aantrok te laten variëren. Om alles binnen de boundaries van ons vierkant te houden werd er ook de operator limit gebruikt. Hierna gaven we de gecreëerde paraticles nog een path aan de hand van een feedbackloop. Desondanks dat ik initieel dacht dat dit veel beter ging aanleunen bij wat ik wou bereiken en de richting gin zijn die ik ging uitgaan was ik toch niet helemaal verkocht. Het voordeel binnen deze techniek was dat er al veel meer echt een visual was die constant in de achtergrond was, waardoor er van het eerste moment sowieso iets gebeurde. Het nadeel was dat met de feedbackloop voor een path te creëren die ik zelf ook wil gaan gebruiken de lijnen heel messy worden en je misschien niet direct doorhebt hoe je als gebruiker een invloed hebt, terwijl er wel drie parameters zijn die je makkelijk kan linken aan de ultrasonic sensor: X, Y en Z. De attractor is ook duidelijker van een meer 3D perspectief hiermee zie je duidelijker dat de particles naar boven worden gezogen en niet wat raar in een gat, maar dit zou er puur als start op de beamer wel raar gaan uitzien.
 
