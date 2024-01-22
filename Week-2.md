@@ -20,8 +20,8 @@ Ik ging verder met meerder ultrasonic sensors op mijn bord te plaatsen om te zie
 
 https://github.com/SeppeHuysegoms/PassionProject/assets/113670522/3a5efa8b-1909-47e1-a9cd-6ae3110df337
 
-<img width="1104" alt="Screenshot 2024-01-22 at 22 39 14" src="https://github.com/SeppeHuysegoms/PassionProject/assets/113670522/72ccfc92-7c75-45b4-a3de-b75e99abc443">
-<img width="939" alt="Screenshot 2024-01-22 at 22 39 28" src="https://github.com/SeppeHuysegoms/PassionProject/assets/113670522/b6761457-68f1-480d-b0ea-0abb70573908">
+<img width="450" alt="Screenshot 2024-01-22 at 22 39 14" src="https://github.com/SeppeHuysegoms/PassionProject/assets/113670522/72ccfc92-7c75-45b4-a3de-b75e99abc443">
+<img width="450" alt="Screenshot 2024-01-22 at 22 39 28" src="https://github.com/SeppeHuysegoms/PassionProject/assets/113670522/b6761457-68f1-480d-b0ea-0abb70573908">
 
 
 Hierna ging ik verder met arduino in Touch Designer, het was me gelukt om 1 input te verkrijgen nu ging ik hier verder om ervoor te zorgen dat ik ook meerdere inputs data kon uitlezen om te gaan gebruiken. Ik zorgde ervoor dat nu een ultrasonic sensor de grootte beïnvloede en de  andere de positie.
