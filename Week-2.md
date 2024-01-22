@@ -13,9 +13,18 @@ Nadien ging ik verder met de oefening, je zorgt ervoor dat je de laatste waarde 
 
 Dinsdag ging ik doorheen de dag verder met het updaten van mijn blog zodat dit afgerond was en ging ik tussendoor ook verder met het werken met arduino. Een probleem dat ik de dag voordien opmerkte was dat tijdens het aansturen van de bal met mijn vinger de ultrasonic sensor soms naar null sprong en dus geen signaal opving doordat mijn vinders te smal waren om het signaal door te sturen. Door gebruik te maken van een groter oppervlak zoals een stuk karton kwam dit al veel minder voor, aan de hand van code zou ik dit ook verder kunnen gaan oplossen door de null er te gaan uit filteren, al is dit geen waterdichte oplossing als een persoon zijn vingers gebruikt een meermaals het signaal mist. 
 
+![20240117_090024](https://github.com/SeppeHuysegoms/PassionProject/assets/113670522/96080817-2212-4f6b-9f1e-49ab20718c48)
+
 Ik ging verder met meerder ultrasonic sensors op mijn bord te plaatsen om te zien hoe dit werkte en hoe de plaatsing het beste van plan ging. Om ervoor te zorgen dat ze elkaar nu niet blokkeerde plaatse ik ze allemaal naast elkaar waardoor het niet mogelijk was om ze aan te sturen met je vingers. Hiervoor moet ik ze horizontaal naast elkaar plaatse in de andere richting, momenteel weet ik niet of dit mogelijk is aangezien de draden die ik denk hiervoor nodig te hebben niet passen op de pinnen. Zelfs als ik ze zo kan plaatsen moet ik zien of er niet te veel plaats tussen is om aan te sturen met 1 hand. 
 
-Hierna ging ik verder met arduino in Touch Designer, het was me gelukt om 1 input te verkrijgen nu ging ik hier verder om ervoor te zorgen dat ik ook meerdere inputs data kon uitlezen om te gaan gebruiken. 
+
+https://github.com/SeppeHuysegoms/PassionProject/assets/113670522/3a5efa8b-1909-47e1-a9cd-6ae3110df337
+
+<img width="1104" alt="Screenshot 2024-01-22 at 22 39 14" src="https://github.com/SeppeHuysegoms/PassionProject/assets/113670522/72ccfc92-7c75-45b4-a3de-b75e99abc443">
+<img width="939" alt="Screenshot 2024-01-22 at 22 39 28" src="https://github.com/SeppeHuysegoms/PassionProject/assets/113670522/b6761457-68f1-480d-b0ea-0abb70573908">
+
+
+Hierna ging ik verder met arduino in Touch Designer, het was me gelukt om 1 input te verkrijgen nu ging ik hier verder om ervoor te zorgen dat ik ook meerdere inputs data kon uitlezen om te gaan gebruiken. Ik zorgde ervoor dat nu een ultrasonic sensor de grootte beïnvloede en de  andere de positie.
 
 ## Woensdag
 
@@ -29,11 +38,28 @@ Aangezien het solderen en hele arduino gebeuren nog iets zeer onbekend was voor 
 
 Hierna ging ik aan de slag met sound, ik bekeek een video die me insights gaf rond hoe ik aan de slag kan gaan met geluid binnen TouchDesigner. Dit is een element dat ik graag wil toevoegen binnen de installatie om het een totaalervaring te maken, al zal dit afhankelijk zijn van hoeveel tijd ik tot mijn beschikking heb op het einde van het project. Dit deed ik terwijl ik onderweg en terugkwam van de exhibitie van Florent Schirrer.
 
-Eenmaal op de exhibitie was het vooral kijken en inspiratie opdoen. Er waren in totaal vijf werken die werden tentoongesteld. Waarvan drie werken aanleunde bij wat ik wou gaan bereiken met mijn installatie.
+Eenmaal op de exhibitie was het vooral kijken en inspiratie opdoen. Er waren in totaal vijf werken die werden tentoongesteld. Waarvan drie werken aanleunde bij wat ik wou gaan bereiken met mijn installatie, dit ware degene waar echt een input was die volledig werd verwerkt door TouchDesigner om er zo visueel iets mee te gaan doen.
+
+https://github.com/SeppeHuysegoms/PassionProject/assets/113670522/36d463b0-b8b6-4071-adaa-941f2b6248a0
+
 
 De eerste hiervan was een soort van spel, het was de bedoeling dat je de balletjes naar de rechthoek bracht en eens hier twee seconden een bal was ging je naar het volgende level. Deze installatie werkte aan de hand van een Kinect die het contract tussen de muur en de tape ging meten om ze de elementen toe te voegen aan de compositie in TouchDesigner.  Het was hier al interessant om te zien hoe mensen gingen spelen met de tape en hoe ze echt in het spel gezogen werden.
 
+https://github.com/SeppeHuysegoms/PassionProject/assets/113670522/5b404ead-03e4-4f7f-b58b-49c0c1f04a37
+
+
+https://github.com/SeppeHuysegoms/PassionProject/assets/113670522/08556cc7-81d9-44e9-a725-447ec8560d81
+
+
+
 De tweede installatie was er een die reageerde op audio, het was een lijn die constant draaide op basis van een beat of peak ging er een golf in de lijn komen waardoor je dit in de cirkel zou gaan zien. Ondertussen werden ook de kleuren constant aangepast waardoor je een heel veranderlijke installatie kreeg die er elke keer anders uitzag.
+
+
+https://github.com/SeppeHuysegoms/PassionProject/assets/113670522/0f9ae801-13ff-4b05-90db-380543f6d17f
+
+
+https://github.com/SeppeHuysegoms/PassionProject/assets/113670522/66039bcb-25a1-4e5a-9e8c-531aafc3dbba
+
 
 Er was ook nog een derde installatie die in mijn ogen ook het dichtste aansluit bij wat ik wil gaan bereiken. Dit was een installatie waar aan de hand van een kinect verschillende delen van het lichaam werden getracked, elke keer als er iets bewoog kwam er een extra vlek/liquid stroom op het scherm. Door een beweging te maken kon je dan een liquid pad gaan maken. Ook hier werd er constant gespeeld met kleur zodat de verschillende lagen duidelijk waren. Bij deze installatie was het echt leuk om te zien wat voor zotte bewegingen mensen gingen gaan maken om zo een leuk effect te gaan creëren. Het leukste van al was dat het ook heel simpel was, op een bepaald moment waren er twee kinderen gewoon heen en weer aan het lopen en zo aan het spelen met de installatie.
 
@@ -45,7 +71,9 @@ Op het laatste van de dag stuurde ik nog Simon, deze had me tijdens een gesprek 
 
 Vrijdag ging een zeer groot deel van mijn tijd naar het bekijken van de werken van de eerste jaars en hierop feedback te geven. 
 
-Ik kreeg hiernaast ook antwoord op mijn mail van Simon. Hij stuurde me dat de arduino mega was vast gesoldeerd in het project en het dus niet meer mogelijk was om deze te gebruiken. Maar stuurde me wel een link naar degenen die hij had aangekocht, dit was geen echte arduino en hierdoor een stuk goedkoper, maar wel even betrouwbaar aangezien hij hem al had gebruikt. Ik zocht verder naar de nodige materialen, ik voegde de PCB platen toe, stackable headers zodat ik mij arduino niet moest vast solderen en nog extra kabels voor de zekerheid.
+<img width="1040" alt="Screenshot 2024-01-19 at 16 52 39" src="https://github.com/SeppeHuysegoms/PassionProject/assets/113670522/0d2c765c-9af7-420b-9020-a986cfd835cf">
+
+Ik kreeg hiernaast ook antwoord op mijn mail van Simon. Hij stuurde me dat de Arduino mega was vast gesoldeerd in het project en het dus niet meer mogelijk was om deze te gebruiken. Maar stuurde me wel een link naar degenen die hij had aangekocht, dit was geen echte arduino en hierdoor een stuk goedkoper, maar wel even betrouwbaar aangezien hij hem al had gebruikt. Ik zocht verder naar de nodige materialen, ik voegde de PCB platen toe, stackable headers zodat ik mij Arduino niet moest vast solderen en nog extra kabels voor de zekerheid.
 
 Ik nam ook de nodige contacten op voor de rest van de nodige materialen. Zo regelde ik een soldeerbout en kon ik via medestudenten ook nog extra arduino onderdelen regelen.
 
