@@ -1,1 +1,26 @@
 # Week 3
+
+## Maandag
+
+Maandag starte ik mijn dag door in de voormiddag feedback te geven aan de tweede jaars. Toen dit was afgerond ging ik verder met na te denken over de consult die de dag nadien doorging. Ik stelde een lijst op van dingen die ik zelf eerst nog moest onderzoeken zodat ik hier dan nog verder vragen kon opstellen. Zo ging ik op eerste onderzoek rond info over het budalab, ik keek naar de openingsuren en ook naar welke machine ik nodig had om mijn box te gaan maken op het einde van mijn project. De rest van de voormiddag spendeerde ik nog naar me wat bij te lezen/leren rond arduino, aangezien ik nog steeds de indruk had dat ik hier rond nog veel niet wist. Zo keek ik zeer simpele video's rond hoe dat ik kon solderen in het algemeen, specifiek rond solderen van een arduino mega, ...
+
+
+In de namiddag ging ik verder met mijn eindopdracht in TouchDesigner, omdat ik nog steeds wat problemen ondervond besloot ik om eens snel op een andere manier dingen te testen. In de eerste versie ging ik zelf volledig mijn particles gaan maken van 0, voor de tweede versie ging ik aan de slag met de particles GPU tool in TouchDesigner zelf. De basis setup kon ik snel en makkelijk opbouwen door de eerdere oefeningen die ik al had gemaakt rond particles. Ik voegde al een feedback loop toe om het pad van de cirkel langer zichtbaar te houden, voegde de noise toe om de partciles te laten bewegen en op het laatset nog een feedbackloop om mijn gewenste effect te gaan creëeren. Het was nu ook eerst hier kijken hoe ik aan de slag moest om aan de hand van een shape die ik kon gaan aansturen particles te gaan genereren. Op het eerste zicht zag alles er goed uit maar ik merkte dat er in het midden ook constant partciles werden gegenereerd zonder dat ik hier passeerde met de bol. Ik probeerde zoveel mogelijk te zoeken naar wat de oorzaak kon zijn, schakelde verschillende operators uit, veranderde parameters maar zonder resultaat. Desondanks dat de basis dus wel werkte klopte de details nog niet iets waar ik dus verder nog naar moest kijken. Het goede was dat ik wel sowieso een versie had van mijn eindresultaat dat al werkte, ik wilde de eerste versie wel nog verder uitwerken zodat ik kon vergelijken welke het meest performant was en visueel dus ook hogere framerate en eindresultaat kon opleveren.
+
+
+## Dinsdag
+
+Dinsdag starte ik met mijn consult waar ik de volgende vragen stelde:
+
+- Hoe pak ik het beste mijn Arduino setup aan, tonen van aangekochte artikelen.
+- Budalab pasje, is hier Devine pas voor of zelf registreren?
+- Welke machine hier effectief voor nodig => op basis van onderzoek denk ik de 4-assige CNC frees.
+- Tips rond gebruik hiervan aangezien er al eerder boxen zijn gemaakt.
+- Vragen rond presentatie, is dit enkel tonen van eindresultaat of is het de bedoeling dat volledige proces getoond word?
+- Is er een mogelijkheid voor een testpresentatie?
+- Plaats ik op de github al mijn oefeningen of enkel het eindresultaat?
+
+- Budalab bezoek
+- Consult
+- simon tips
+- aanlevering van onderdelen
