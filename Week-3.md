@@ -29,4 +29,11 @@ Hierna ging ik ook nog even langs bij Simon Vanherweghe, ik wou snel eens kijken
 
 Hierna snelde ik naar huis, omdat ik het nieuws had gekregen dat al mijn onderdelen al waren aangekomen. Ik deed enkele snelle en simpele tests om er zeker van te zijn dat alle onderdelen ook effectief werkte en ik niet sommige nog opnieuw zou moeten bestellen, maar dit was niet het geval.
 
+## Donderdag
+
+![circuit](https://github.com/SeppeHuysegoms/PassionProject/assets/113670522/d6a8e1c4-8a75-471f-81a0-7c95878c02f7)
+
+
+Donderdag lag de focus op het voorbereidend werk van mijn Arduino/solderen. Ik testte de verschillende zaken rond bekabeling voor mijn project, zo was er een schroefterminal waarin je twee kabels kon steken en ik zo makkelijk mijn ground en 5 volt input kon gaan splitsen waardoor ik niet 1 groot circuit moest gaan maken maar het in twee kon gaan opdelen. Voor de rest van de dag deed ik nog verschillende kleine test met de arduino, maakte ik eerst op een plank een layout om een beter beeld hierover te krijgen, maakte een visueel plan op zodat ik een duidelijk beeld had van hoe ik alles moest gaan aanpakken. Een probleem dat ik even tegenkwam was met de buttons, er zouden drie buttons moeten geplaatst worden bovenaan, ik dacht eerst deze allemaal los te monteren in de box maar besefte snel dat dit te moeilijk ging zijn. Ik keek daarom om deze te monteren op een PCB plaat zodat ik deze tegen de bovenkant kon gaan plakken van de box. Het probleem dat direct oprees was dat ik hierdoor niet de nodige kabels en resistors bovenaan kon gaan plaatsen aangezien deze geblokkeerd zou worden door de box, ik bekeek enkele videos van hoe een circuit wordt gemaakt op een pbc plaat, en hoe je onderaan verbindingen kon maken aan de hand van solderen, maar ook aan de hand van kabels. Hierdoor was er terug even duidelijkheid rond hoe ik dit toch kon gaan oplossen. 
+
 
