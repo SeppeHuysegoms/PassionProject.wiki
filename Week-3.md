@@ -20,6 +20,11 @@ Dinsdag starte ik met mijn consult waar ik de volgende vragen stelde:
 - Is er een mogelijkheid voor een testpresentatie?
 - Plaats ik op de github al mijn oefeningen of enkel het eindresultaat?
 
+Tijdens de consult werd er mij een handige [link](https://makezine.com/projects/make-custom-shields-microcontroller-board/) doorgestuurd voor mijn arduino vraag waarbij er een custom shield werd gemaakt die je dan op je arduino kon gaan plaatsen. Ook voor de budalab werd mij de nodige informatie gegeven, zo zal het de lasercutter zijn die ik zal moeten gebruiken en zal ik hier een plan voor moeten gaan uittekenen aan de hand van illustrator. Hierna werd er ook een testpresentatie ingepland volgende week maandag. Voor de presentatie werden de criteria overlopen en is het dus de bedoeling dat er het gehele proces van begin tot eindresultaat wordt getoond.
+
+
+In de namiddag ging ik snel eens langs bij het budalab om te horen of mijn project geen 
+
 - Budalab bezoek
 - Consult
 - simon tips
