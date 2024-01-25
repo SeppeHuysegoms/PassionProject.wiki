@@ -23,9 +23,10 @@ Dinsdag starte ik met mijn consult waar ik de volgende vragen stelde:
 Tijdens de consult werd er mij een handige [link](https://makezine.com/projects/make-custom-shields-microcontroller-board/) doorgestuurd voor mijn arduino vraag waarbij er een custom shield werd gemaakt die je dan op je arduino kon gaan plaatsen. Ook voor de budalab werd mij de nodige informatie gegeven, zo zal het de lasercutter zijn die ik zal moeten gebruiken en zal ik hier een plan voor moeten gaan uittekenen aan de hand van illustrator. Hierna werd er ook een testpresentatie ingepland volgende week maandag. Voor de presentatie werden de criteria overlopen en is het dus de bedoeling dat er het gehele proces van begin tot eindresultaat wordt getoond.
 
 
-In de namiddag ging ik snel eens langs bij het budalab om te horen of mijn project geen 
+In de namiddag ging ik snel eens langs bij het budalab om te horen of mijn project geen problemen of moeilijkheden zou hebben aangezien de buttons zeer klein zijn. Ze zeiden dat dit gen problemen mocht brengen en herinnerde me nog eens aan de tekening en de regels die online op hun website stonden.
 
-- Budalab bezoek
-- Consult
-- simon tips
-- aanlevering van onderdelen
+Hierna ging ik ook nog even langs bij Simon Vanherweghe, ik wou snel eens kijken hoe hij zijn arduino project had aangepakt qua solderen, plakken van onderdelen, bedrading,... . Hij haalde voor mij even de installatie boven en vertelde mij dat hij in het begin aan de slag ging door heel het circuit op papier uit te tekenen en nadien pas effectief te beginnen solderen. Hij soldeerde alles vast aan zijn onderdelen zelf, iets waar ik naar moet kijken of er een alternatief voor bestaat aangezien ik sommige onderdelen leen van andere, indien dit niet mogelijk is zal ik hen moeten vragen om deze over te kopen.
+
+Hierna snelde ik naar huis, omdat ik het nieuws had gekregen dat al mijn onderdelen al waren aangekomen. Ik deed enkele snelle en simpele tests om er zeker van te zijn dat alle onderdelen ook effectief werkte en ik niet sommige nog opnieuw zou moeten bestellen, maar dit was niet het geval.
+
+
