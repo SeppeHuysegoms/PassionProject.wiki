@@ -167,6 +167,7 @@ Ik ging hierna verder met de verkregen feedback, ik las het verkregen artikel ro
 Donderdag volgde ik nog enkele oefeningen die op mijn pad waren gekomen, dit keer van een andere creator namelijk [pao olea](https://www.youtube.com/@pao_olea). Deze tutorials spraken me aan omdat ik zag aan de tumbnail dat ze elke keer werkte met een cirkel, maar dat deze verschillende texturen, lagen of onderdelen had waardoor deze er toch elke keer volledig anders uitzag. Uit interesse hoe ze haar resultaten bekwam koos ik er dan ook voor om enkel videos te volgen.
 
 https://github.com/SeppeHuysegoms/PassionProject/assets/113670522/3b23f20d-deeb-4051-8569-f44a926dfd07
+
 <img width="450" alt="Screenshot 2024-01-16 at 11 18 16" src="https://github.com/SeppeHuysegoms/PassionProject/assets/113670522/0c5e13ea-a946-4587-800e-798202b9cd57">
 
 
